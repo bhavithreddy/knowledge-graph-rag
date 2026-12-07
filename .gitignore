@@ -6,6 +6,12 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
+# SEC source data
+/data/raw/
+
+# Generated and cached data
+/data/cache/
+
 # Secrets
 .env
 *.pem
